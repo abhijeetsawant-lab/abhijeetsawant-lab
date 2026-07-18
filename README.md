@@ -4,7 +4,7 @@
 
 **2nd Year B.Tech CSE Student • Building towards AI/ML & MLOps**
 
-📍 MIT CSN, Aurangabad (Chhatrapati Sambhajinagar), Maharashtra
+📍 DIEMS CSN, Aurangabad (Chhatrapati Sambhajinagar), Maharashtra
 
 </div>
 
@@ -12,6 +12,7 @@
 
 ## 📜 About
 
+<img align="right" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="300"/>
 ```yaml
 # abhi.yaml
 
@@ -37,7 +38,47 @@ creed: >
 
 ## ⚗️ Tech I've Touched
 
-<img src="https://skillicons.dev/icons?i=python,java,flutter,nodejs,express,postgres,sqlite,git,github,docker,linux&perline=11&theme=dark"/>
+<div align="center">
+<br/>
+
+<table>
+<tr>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50"/>
+<br/><sub><b>TypeScript</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50"/>
+<br/><sub><b>JavaScript</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50"/>
+<br/><sub><b>Python</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50"/>
+<br/><sub><b>React</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" height="50"/>
+<br/><sub><b>Java</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50"/>
+<br/><sub><b>Docker</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" height="50"/>
+<br/><sub><b>REST API</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50"/>
+<br/><sub><b>GitHub</b></sub>
+</td>
+</tr>
+</table>
+
+<br/>
 
 <br/><br/>
 
