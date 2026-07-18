@@ -4,7 +4,8 @@
 
 **2nd Year B.Tech CSE Student • Building towards AI/ML & MLOps**
 
-📍 MIT CSN, Aurangabad (Chhatrapati Sambhajinagar), Maharashtra
+📍 DIEMS
+ CSN, Aurangabad (Chhatrapati Sambhajinagar), Maharashtra
 
 </div>
 
@@ -45,20 +46,20 @@ creed: >
 <table>
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/c-icon.svg" width="50" height="50"/>
-<br/><sub><b>C</b></sub>
+<img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50"/>
+<br/><sub><b>TypeScript</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/html-icon.svg" width="50" height="50"/>
-<br/><sub><b>HTML</b></sub>
-</td>
-<td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/css-icon.svg" width="50" height="50"/>
-<br/><sub><b>CSS</b></sub>
+<img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50"/>
+<br/><sub><b>JavaScript</b></sub>
 </td>
 <td align="center" width="90">
 <img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50"/>
 <br/><sub><b>Python</b></sub>
+</td>
+<td align="center" width="90">
+<img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50"/>
+<br/><sub><b>React</b></sub>
 </td>
 <td align="center" width="90">
 <img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" height="50"/>
