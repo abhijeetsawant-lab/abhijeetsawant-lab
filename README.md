@@ -11,6 +11,10 @@
 
 <br/>
 
+<div align="center">
+<img src="./scanner.svg" width="100%" alt="Robot scanning Abhi's profile picture"/>
+</div>
+
 ## 📜 About
 
 <img align="right" src="https://media.giphy.com/media/L8K62iTDkzGX6/giphy.gif" width="300"/>
@@ -46,35 +50,35 @@ creed: >
 <table>
 <tr>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/ts-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=ts" width="50" height="50"/>
 <br/><sub><b>TypeScript</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=js" width="50" height="50"/>
 <br/><sub><b>JavaScript</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=py" width="50" height="50"/>
 <br/><sub><b>Python</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=react" width="50" height="50"/>
 <br/><sub><b>React</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=java" width="50" height="50"/>
 <br/><sub><b>Java</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/docker-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=docker" width="50" height="50"/>
 <br/><sub><b>Docker</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/restapi-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=postman" width="50" height="50"/>
 <br/><sub><b>REST API</b></sub>
 </td>
 <td align="center" width="90">
-<img src="https://techstack-generator.vercel.app/github-icon.svg" width="50" height="50"/>
+<img src="https://skillicons.dev/icons?i=github" width="50" height="50"/>
 <br/><sub><b>GitHub</b></sub>
 </td>
 </tr>
