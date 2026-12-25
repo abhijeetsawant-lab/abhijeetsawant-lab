@@ -12,7 +12,7 @@
 <br/>
 
 <div align="center">
-<img src="./scanner.svg" width="100%" alt="Robot scanning Abhi's profile picture"/>
+<img src="./scanner-ascii.svg" width="100%" alt="Robot scanning Abhi's profile picture"/>
 </div>
 
 ## 📜 About
